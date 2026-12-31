@@ -108,7 +108,7 @@ For accepted histories average the closest points of $`C_n`$. Convexity,
 the triangle inequality and the unconditional reconstruction bound give
 
 ```math
-\operatorname{dist}_1(a,C_n)
+\mathrm{dist}_1(a,C_n)
 \le \zeta+\frac{L}{p\sqrt k}
 ```
 
