@@ -1,0 +1,21 @@
+# Correlated entanglement dilution
+
+> A target can correlate positions while preserving each prescribed pair.
+> Its total correlation and required squared fidelity determine the Bell rate.
+
+## Start with the question
+
+- [Overview](README.md) gives a readable two-flag example and operational units.
+- [Theorem](science/README.md) defines admissible targets, the budget, and the binary formula.
+- [Converse](science/converse.md) proves conditional sampling and charges the target entropy.
+- [Worked example](science/flags.md) separates the scalar asymptotic rate and the finite uncapped calculation.
+
+## Study and verification
+
+- [Milestones](learning/README.md) link each question to a proof or prerequisite.
+- [Reading bridge](learning/bridge.md) connects ordinary preparation cost to changing targets.
+- [References](references/README.md) identify the imported marginal theorem.
+- [Verification](verification/README.md) gives the command and exact finite checks.
+
+The prepared state has a fixed Bell supply. Only the target has exact marginals.
+The global comparison uses squared fidelity. The rate formula involves a regularized cost.
